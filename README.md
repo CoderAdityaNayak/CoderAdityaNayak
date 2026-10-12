@@ -24,7 +24,8 @@
 
 
 ### 🏅 AWARDS
-* **Team Printango:** 🏆 Best Prototype Award [IPBL EXHIBITION 2026]
+* **Team SoCalledEngineers:** 🏆 First Place (Winner) -PS3-Hackathon Premier League @SMVITM (3 week hackathon, 10 teams) 
+* **Team Pentagun:** 🏆 Best Prototype Award [IPBL EXHIBITION 2026]
 * **Team APIcalypse:** ☁️ Best Vultr Build Award
 ## 📜 Certifications
 
