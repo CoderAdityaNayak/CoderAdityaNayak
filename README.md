@@ -7,7 +7,7 @@
 <br/>
 
 <a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=38BDF8&width=500&lines=Current+Role%3A+HackerRank+Campus+Crew;Current+Role%3A+Active+HackerRanker;Interests%3A+Web+Dev+%26+Open+Source;Status%3A+Always+building+%26+learning" alt="Roles & Interests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=38BDF8&width=500&lines=Current+Role%3A+HackerRank+Campus+Crew;Current+Role%3A+Active+HackerRanker;GOOGLESTUDENTAMB%3A+SMVITM+2026+%26+Open+Source;Status%3A+Always+building+%26+learning" alt="Roles & Interests" />
 </a>
 
 
